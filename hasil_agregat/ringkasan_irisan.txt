@@ -1,0 +1,5 @@
+Citra t1-linear: 1142 | dikeluarkan karena QC: 0 | diproses: 1142
+Irisan koronal: 16 irisan, MNI y = -40 sampai -10 mm (jarak 2.0 mm), ukuran 224x224
+Indeks voksel irisan dari header (sumbu y): 79..109 dari 208
+Berhasil: 1142 (sudah ada=1142) | gagal: 0
+Ukuran per file: 16x224x224 float16 (sekitar 1.6 MB)

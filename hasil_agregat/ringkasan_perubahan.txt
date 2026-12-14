@@ -1,0 +1,4 @@
+Irisan koronal MNI y = -26 mm (indeks 7 dari 16)
+pMCI: n=145 | rata-rata |bulan12 - baseline| = 0.211 | rata-rata |baseline - rata-rata kelompok| = 0.443 | rasio = 0.48
+sMCI: n=426 | rata-rata |bulan12 - baseline| = 0.201 | rata-rata |baseline - rata-rata kelompok| = 0.443 | rasio = 0.45
+Rasio < 1: perubahan 12 bulan dalam satu subjek lebih kecil daripada perbedaan antar-subjek.

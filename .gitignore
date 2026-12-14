@@ -1,0 +1,77 @@
+# Citra MRI dan turunannya
+*.nii
+*.nii.gz
+*.dcm
+*.DCM
+*.npy
+*.npz
+*.mat
+*.h5
+adni_raw/
+bids/
+caps/
+clinica_wd/
+slices/
+
+# Tabel berisi PTID / Image ID / prediksi per subjek
+*.csv
+*.tsv
+*.xlsx
+folds.json
+urls.txt
+subjects.txt
+image_ids*.txt
+sessions*.tsv
+ADNIMERGE*
+
+# Bobot model dan log (log Clinica/latih bisa memuat PTID)
+*.pt
+*.pth
+*.ckpt
+*.log
+log_*.txt
+nohup.out
+
+# Gambar (montase QC dan cek irisan memuat citra MRI)
+*.png
+*.jpg
+*.jpeg
+*.pdf
+# Grafik agregat untuk laporan boleh disertakan setelah diperiksa
+!laporan/gambar/*.png
+
+# Isi folder data/ dan hasil/ 
+data/*
+!data/README.md
+hasil/*
+kohort/
+!hasil_agregat/
+!hasil_agregat/*.txt
+!hasil_agregat/README.md
+# Berkas versi lingkungan boleh ikut
+!lingkungan/*.txt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.xdv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

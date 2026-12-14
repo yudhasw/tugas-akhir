@@ -1,0 +1,9 @@
+Scan terpilih (utama): 1142 | folder Image ID ditemukan di adni_raw/: 1142
+Subjek: 571 | lengkap (ses-M000 + ses-M012): 571 | baru sebagian: 0 | belum ada: 0
+Subjek lengkap per fase: ADNI1=215, ADNI2=207, ADNI3=48, ADNIGO=101
+Scan belum ada: 0 (semua scan sudah ada)
+
+Konversi 571 subjek: sudah ada (dilewati)=1138, berhasil=4
+Kekuatan medan semua sesi (daftar vs header DICOM): sesuai=1142, header DICOM tanpa kekuatan medan (dipakai nilai daftar)=1
+Manufacturer: Siemens=2, Philips=1, GE=1
+Daftar sesi untuk Clinica: /mnt/d/TA/data/bids/code/sessions_tersedia.tsv

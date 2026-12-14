@@ -1,0 +1,7 @@
+Python 3.10.22
+ANTs Version: 2.6.5.dev1-g89fa5be
+Compiled: Apr 27 2026 14:11:35
+
+Chris Rorden's dcm2niiX version v1.0.20260724  GCC15.3.0 x86-64 (64-bit Linux)
+v1.0.20260724
+clinica, version 0.12.0

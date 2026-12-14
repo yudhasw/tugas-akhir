@@ -1,0 +1,16 @@
+Subjek kohort: 571 | dikeluarkan (QC): 0 | tanpa file irisan lengkap: 0 | dipakai: 571
+Strata (label x medan): pMCI|1.5T=85, pMCI|3T=60, sMCI|1.5T=130, sMCI|3T=296
+
+Fold   Latih   Val   Uji   pMCI uji   1,5T uji   pMCI latih%
+0        388    68   115         29         43         25.5
+1        388    69   114         29         43         25.5
+2        388    69   114         29         43         25.5
+3        388    69   114         29         43         25.5
+4        388    69   114         29         43         25.5
+
+Cek kebocoran: lulus (tidak ada subjek yang sama di latih/val/uji dalam satu fold; setiap subjek tepat satu kali menjadi data uji).
+Fase di uji fold 0: ADNI1=43, ADNI2=50, ADNI3=4, ADNIGO=18
+Fase di uji fold 1: ADNI1=43, ADNI2=42, ADNI3=12, ADNIGO=17
+Fase di uji fold 2: ADNI1=43, ADNI2=42, ADNI3=13, ADNIGO=16
+Fase di uji fold 3: ADNI1=43, ADNI2=30, ADNI3=9, ADNIGO=32
+Fase di uji fold 4: ADNI1=43, ADNI2=43, ADNI3=10, ADNIGO=18

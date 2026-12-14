@@ -1,0 +1,26 @@
+=== M1 ===
+fold n_val n_uji pMCI_uji  AUC_val  AUC_uji ep_best ep_run dtk/ep
+   0    68   115       29   0.7676   0.7153      21     31     59
+   1    69   114       29   0.7240   0.7195       7     17     60
+   2    69   114       29   0.8456   0.7093       7     17     61
+   3    69   114       29   0.6572   0.7073       8     18     61
+   4    69   114       29   0.7087   0.7690      10     20     61
+AUC uji per fold: rata-rata 0.7241 ± 0.0256 (SD, n=5 fold)
+AUC uji gabungan (pooled, 571 subjek): 0.6802
+  catatan: pooled menggabungkan logit antar-fold yang skalanya bisa berbeda; angka utama tetap rata-rata per fold.
+
+=== M2 ===
+fold n_val n_uji pMCI_uji  AUC_val  AUC_uji ep_best ep_run dtk/ep
+   0    68   115       29   0.7324   0.7261      10     20    117
+   1    69   114       29   0.7466   0.6819      15     25    118
+   2    69   114       29   0.8133   0.7440      13     23    113
+   3    69   114       29   0.7393   0.7523      17     27    114
+   4    69   114       29   0.7607   0.7136      13     23    113
+AUC uji per fold: rata-rata 0.7236 ± 0.0278 (SD, n=5 fold)
+AUC uji gabungan (pooled, 571 subjek): 0.7067
+  catatan: pooled menggabungkan logit antar-fold yang skalanya bisa berbeda; angka utama tetap rata-rata per fold.
+
+=== M2 − M1 (AUC uji per fold) ===
+  +0.0108, -0.0375, +0.0347, +0.0450, -0.0554
+  rata-rata -0.0005 | M2 lebih baik di 3/5 fold
+  uji signifikansi: paired bootstrap di evaluasi.py (bukan dari 5 angka ini).
