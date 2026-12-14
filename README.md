@@ -68,24 +68,6 @@ ta-konversi-mci-vit/
 
 Daftar lengkap ada di `lingkungan/`. Perangkat: WSL2 Ubuntu, GPU NVIDIA GeForce RTX 4050 Laptop 6 GB.
 
-```bash
-conda activate ta
-pip install -r lingkungan/requirements_ta.txt
-```
-
-## Menjalankan
-
-Langkah lengkap, perintah, dan titik rawan ada di [docs/TUTORIAL_MENJALANKAN_ULANG.md](docs/TUTORIAL_MENJALANKAN_ULANG.md). Tutorial itu ditulis untuk folder kerja lokal tempat semua skrip berada di satu folder (`/mnt/d/TA/kode`). Dari repo ini, jalankan skrip dengan path foldernya, misalnya:
-
-```bash
-conda activate ta
-python kode/4_pelatihan_inferensi/latih.py --model m1 --fold semua --batch 4 --akum 4 --lanjut
-python kode/4_pelatihan_inferensi/inferensi.py --model m1
-python kode/5_evaluasi/evaluasi.py
-```
-
-`latih.py` dan `inferensi.py` mengimpor `ta_data.py` dan `ta_model.py`, sehingga keempatnya harus tetap berada di folder yang sama. Lokasi data bawaan (`/mnt/d/TA/...`) dapat diganti lewat opsi `--kohort`, `--folds`, `--slices`, dan `--hasil`/`--keluaran`.
-
 ## Hasil utama (agregat)
 
 | Model | AUC (rata-rata per *fold*) | ECE DET → TS | AUROC deteksi kesalahan (gabungan) |
